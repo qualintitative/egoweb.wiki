@@ -38,7 +38,7 @@ http://www.microsoft.com/en-us/download/details.aspx?id=14632
 3b) To bootstrap a user with username 'egoweb' and password 'egoweb', execute this SQL, which I do through the 'SQL' tab in phpmyadmin:
 INSERT INTO user (email, password, name, lastActivity, permissions)
  VALUES
-  ('egoweb', '14e7098ba1e09a59aa7741d83ed93598:7AgBx', 'egoweb', NOW(), '11');
+  ('egoweb', '9439e372e3fe923c18f2c60fb3a9e269:WPUEZ', 'egoweb', NOW(), '11');
 
 4) Copy all of egoweb web into the root directory; by default this is c:/wamp/www/. Don't make it a subdirectory; copy the files out.
 
