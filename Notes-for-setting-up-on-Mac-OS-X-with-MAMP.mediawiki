@@ -6,11 +6,11 @@ These instructions are written while working from a github download of egoweb-ma
 For this example, I installed version 3.0.5.
 Through this document, I use the default root password for MySQL "root"</p>
 
-# Configure mamp
+# <p>Configure mamp
 Start mamp app from Applications.
 In "General" tab, select "Run Apache/MySQL server as user" :"www(Apache" / mysql(MySQL)".
 In "MySQL" tab, check "Allow network access to MySQL" checkbox.
-Click "save" and restart mamp.
+Click "save" and restart mamp.</p>
 
 # Create egoweb database
 From the mamp folder, open MySQLWorkbench, and create a new connection: "Database"->"Manage Connections"
