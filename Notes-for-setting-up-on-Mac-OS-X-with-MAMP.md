@@ -30,7 +30,7 @@ Go to the "Server"->"Data Import" menu.
 Select "Import from Self-Contained File" and select "egoweb" as the "Default Target Schema". 
 Click "Start Import"
 
-3b) To bootstrap a user with username 'egoweb' and password 'egoweb', execute this SQL in MySQLWorkbench: INSERT INTO user (email, password, name, lastActivity, permissions) VALUES ('egoweb', '9439e372e3fe923c18f2c60fb3a9e269:WPUEZ', 'egoweb', NOW(), '11');
+3b. To bootstrap a user with username 'egoweb' and password 'egoweb', execute this SQL in MySQLWorkbench: INSERT INTO user (email, password, name, lastActivity, permissions) VALUES ('egoweb', '9439e372e3fe923c18f2c60fb3a9e269:WPUEZ', 'egoweb', NOW(), '11');
 
 4. Copy all of egoweb web into the a root directory directory. Don't make it a subdirectory; copy the files out.
 Change the permissions of the directory to 777 using terminal Terminal "chmod -R 777 *"
