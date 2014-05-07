@@ -2,7 +2,7 @@ egoweb Mac laptop installation instructions 2014-05-06
 
 These instructions are written while working from a github download of egoweb-master, dated 2014-05-06 The laptop I have is a 64-bit MacBook Pro.
 
-1. Install mamp. Go to http://www.mamp.info/en/ and download the appropriate version.
+1. Install mamp.<br> Go to http://www.mamp.info/en/ and download the appropriate version.
 For this example, I installed version 3.0.5.
 Through this document, I use the default root password for MySQL "root"
 
