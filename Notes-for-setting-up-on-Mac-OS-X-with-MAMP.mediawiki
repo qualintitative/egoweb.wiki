@@ -18,10 +18,8 @@ Connection Method: "Local Socket/Pipe"
 Socket/Pipe Path: /Applications/MAMP/tmp/mysql/mysql.sock
 Username: "root"
 Password: "root"
-
 When you're connected to MySQL, run these commands: create database egoweb; grant all on egoweb.* to 'egowebuser'@'localhost' identified by 'egowebpass'; grant all on egoweb.* to 'egowebuser'@'%' identified by 'egowebpass'; flush privileges;
-3a. Install the egoweb database seed file
-
+## Install the egoweb database seed file
 From the download, execute the entire .SQL file against the just-created egoweb database
 I did it using MySQLWorkbench:
 From the mamp folder, open MySQLWorkbench
@@ -30,7 +28,7 @@ Go to the "Server"->"Data Import" menu.
 Select "Import from Self-Contained File" and select "egoweb" as the "Default Target Schema". 
 Click "Start Import"
 
-3b. To bootstrap a user with username 'egoweb' and password 'egoweb', execute this SQL in MySQLWorkbench: INSERT INTO user (email, password, name, lastActivity, permissions) VALUES ('egoweb', '9439e372e3fe923c18f2c60fb3a9e269:WPUEZ', 'egoweb', NOW(), '11');
+## To bootstrap a user with username 'egoweb' and password 'egoweb', execute this SQL in MySQLWorkbench: INSERT INTO user (email, password, name, lastActivity, permissions) VALUES ('egoweb', '9439e372e3fe923c18f2c60fb3a9e269:WPUEZ', 'egoweb', NOW(), '11');
 
 4. Copy all of egoweb web into the a root directory directory. Don't make it a subdirectory; copy the files out.
 Change the permissions of the directory to 777 using terminal Terminal "chmod -R 777 *"
