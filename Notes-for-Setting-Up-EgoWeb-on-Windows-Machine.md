@@ -6,6 +6,8 @@ The laptop I have is a 64-bit Windows 7 laptop
 
 Step 1)
 
+After downloading the EgoWeb.zip file from this repository:
+
 Install wampserver.  Go to http://www.wampserver.com/en/ and download the appropriate version.
  - For this example, I installed version 2.4, 64-bit
  - Nothing unusual in the install; default options all the way
