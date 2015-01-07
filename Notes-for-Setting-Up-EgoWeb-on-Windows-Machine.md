@@ -1,60 +1,68 @@
-egoweb laptop installation instructions
-2014-04-24 
+Download the latest zip file from this repo and extract its contents onto the Desktop. There is a "Master" fork as well as a "dev" fork that has more in progress programming.  
 
-These instructions are written while working from a github download of egoweb-master, dated 2014-04-24
-The laptop I have is a 64-bit Windows 7 laptop
+Windows cannot execute PHP scripts natively.  In order to run Egoweb in Windows, you will need to install WAMP Server.
 
-Step 1)
+1) Install WAMP Server
 
-After downloading the EgoWeb.zip file from this repository:
+Install wampserver. Go to http://www.wampserver.com/en/ and download the appropriate version.
+This example was made using WAMP version 2.5, 64-bit
+Select default options for the install.
+You may also need to install "Visual C++ Redistributable for Visual Studio 2012 Update 4". 
+I got it here, but it's possible this could change: http://www.microsoft.com/en-us/download/confirmation.aspx?id=30679
 
-Install wampserver.  Go to http://www.wampserver.com/en/ and download the appropriate version.
- - For this example, I installed version 2.4, 64-bit
- - Nothing unusual in the install; default options all the way
- - This also required microsoft "vc redist", downloaded straight from Microsoft
- - I got it here, but it's possible this could change:
-http://www.microsoft.com/en-us/download/details.aspx?id=14632
- - Through this document, I have left the root password for MySQL blank
 
-2) Configure wampserver
- - If it's not already running after installation, start wampserver from the windows start menu.  NOTE: this required an admin login to run after initial set up.
-- In the wamp menu in the system tray, enable the rewrite module
- - Edit httpd.conf. In the settings for the root directory [ <Directory /> ], add "AllowOverride all"
- - restart apache/wamp
+2) Start WAMP Server and services
 
-3) Create egoweb database
- - From the wamp menu in the system tray, open a mysql console, and run these commands:
- create database egoweb;
- grant all on egoweb.* to 'egowebuser'@'localhost' identified by 'egowebpass';
- grant all on egoweb.* to 'egowebuser'@'%' identified by 'egowebpass';
- flush privileges;
+If it's not already running after installation, start wampserver from the windows start menu. NOTE: this required an admin login to run after initial set up.
+Locate the WAMP menu in system tray.  If the icon is not green, you may need to manually install a component.   For instance, I had to manually install Apache by going to Apache -> Service -> Install Service, then start it by going to Apache -> Service -> Start Service. 
 
-3a) Install the egoweb database seed file
- - From the download, execute the entire .SQL file against the just-created egoweb database
- - I did it using phpmyadmin:
-   * click on the system tray icon, and visit phpmyadmin
-   * log in using root db and pass configured at install time [or the just-created egowebuser to check it]
-   * go to the "egoweb" database on the left side, then click on the "import" tab in the main panel
-   * Browse to the sql file, and import it
 
-3b) To bootstrap a user with username 'egoweb' and password 'egoweb', execute this SQL, which I do through the 'SQL' tab in phpmyadmin:
-INSERT INTO user (email, password, name, lastActivity, permissions)
- VALUES
-  ('egoweb', '9439e372e3fe923c18f2c60fb3a9e269:WPUEZ', 'egoweb', NOW(), '11');
+3) Edit httpd.conf
 
-4) Copy all of egoweb web into the root directory; by default this is c:/wamp/www/. Don't make it a subdirectory; copy the files out.
+From the WAMP Menu, go to Apache -> httpd.conf.  In Notepad, search for the phrase "AllowOverride all" and remove the hash tag  character (“#”) immediately preceding it.  Save the file.
 
-5) Configure egoweb
- - edit /protected/config/main.php to point at the right database
- - eg, given the configuration above, edit the db settings thus:
-                'db'=>array(
-                        'connectionString' => 'mysql:host=localhost;dbname=egoweb',
-                        'username' => 'egowebuser',
-                        'password' => "egowebpass",
-                        'emulatePrepare' => true,
-                        'charset' => 'utf8',
-                )
 
-6) That should be it. Open a browser and point it to http://localhost
+4) Enable the rewrite module
 
-NOTE: The initial installation was conducted with an administrator account.  A non-admin account could not run wampserver. We attempted to set up wampserver to automatically load at startup without administrative rights but have not figured that out yet.  We will update the documentation when we identify reliable procedures.
+From the WAMP menu, make sure Apache -> Apache Modules -> rewrite_module is checked.  Clicking on an unchecked module will enable it.
+
+
+5) Launch PHPMyAdmin
+
+Click on the WAMP menu in the system tray, and visit PHPMyAdmin, a PHP Application that allows you to manage the MySQL server in WAMP.    A browser should open with PHPMyAdmin loaded.  If you are prompted for a password, leave it blank and log in.
+
+
+6) Create default egoweb database.
+
+In the PHPMyAdmin browser window, click on "databases."  Under "Create database", put in "egoweb" for the database name (all lowercase) and select "utf8_general_ci" for the collation (recommended for fast performance).  Click create.  A new database named "egoweb" should appear in the left sidebar.
+
+
+7) Import database structure from SQL file
+
+In the PHPMyAdmin browser window, click on "egoweb", then select "Import" from the top navigation bar.
+Click on the file input under "File to import".  Find "egoweb_db.sql" in the “sql” folder among the extracted files on the desktop.  After the file is selected, click on "Go" at the bottom of the page.   The Egoweb database should now be populated with tables.
+
+
+8) Add user privileges to egoweb database
+
+In the PHPMyAdmin browser window, click on "privileges" in the navigation menu, then click on the "Add User" link.  The default username is "egowebuser" and the default password is "egowebpass" (if you change these values, you will need to change the corresponding value in the "main.php" config file).  Select "Local" for the host field.  Click on "Go" at the bottom of the page.
+
+
+9) Install the Egoweb PHP files into the WAMP www directory.
+
+Open the folder "C:\wamp\www" and delete the existing files.  You can open it from the WAMP menu by selecting "www directory" 
+Locate the folder "egowebWebApp" among the extracted files on the desktop and copy its contents into "C:\wamp\www".  There should now be a new "index.php" file in the folder "C:\wamp\www"
+
+
+10) Configure egoweb
+
+In the folder “C:\wamp\www\protected", create a new folder named "runtime".
+In the folder “C:\wamp\www\protected\config", rename the file "main.php.example" to "main.php".  If you changed the default database password in step 8, you will need to edit this file and change the corresponding values under the "db" section.
+
+
+11) Start Egoweb
+
+Open a browser and go to "http://localhost" to start using Egoweb.  You will be prompted to create an admin user.  After creating the user, you can log in to Egoweb with the user’s email and password.  Enjoy!
+
+
+NOTE: The initial installation was conducted with an administrator account. A non-admin account could not run wampserver. We attempted to set up wampserver to automatically load at startup without administrative rights but have not figured that out yet. We will update the documentation when we identify reliable procedures.
