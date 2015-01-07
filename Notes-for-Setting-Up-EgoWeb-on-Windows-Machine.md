@@ -1,4 +1,4 @@
-Download the latest zip file from this repo and extract its contents onto the Desktop. There is a "Master" branch as well as a "dev" fork that has more in progress programming.  
+Download the latest zip file from this repo and extract its contents onto the Desktop. There is a "Master" branch as well as a "dev" branch. Dev has more updated code by testing is in progress.  
 
 Windows cannot execute PHP scripts natively.  In order to run Egoweb in Windows, you will need to install WAMP Server.
 
