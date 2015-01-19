@@ -1,0 +1,1 @@
+Repeat steps from the main installation instructions starting with 9 (copy files from the .zip file webapp folder into the www folder).  
