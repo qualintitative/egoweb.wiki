@@ -46,16 +46,15 @@ Step 8) Add user privileges to egoweb database
 
 In the PHPMyAdmin browser window, click on "privileges" in the navigation menu, then click on the "Add User" link.  The default username is "egowebuser" and the default password is "egowebpass" (if you change these values, you will need to change the corresponding value in the "main.php" config file).  Select "Local" for the host field.  Click on "Go" at the bottom of the page.
 
-
 Step 9) Install the Egoweb PHP files into the WAMP www directory.
 
 Open the folder "C:\wamp\www" and delete the existing files.  You can open it from the WAMP menu by selecting "www directory" 
-Locate the folder "egowebWebApp" among the extracted files on the desktop and copy its contents into "C:\wamp\www".  There should now be a new "index.php" file in the folder "C:\wamp\www"
-
+Locate the folder "egowebWebApp" among the extracted files on the desktop and copy its contents into "C:\wamp\www".  There should now be a new "index.php" file in the folder "C:\wamp\www".  
 
 Step 10) Configure egoweb
 
 In the folder “C:\wamp\www\protected", create a new folder named "runtime".
+(UPDATE 2/5/15) In the folder "C\wamp\www", create a new folder called "assets".
 In the folder “C:\wamp\www\protected\config", rename the file "main.php.example" to "main.php".  If you changed the default database password in step 8, you will need to edit this file and change the corresponding values under the "db" section.
 
 Step 11) Start Egoweb
