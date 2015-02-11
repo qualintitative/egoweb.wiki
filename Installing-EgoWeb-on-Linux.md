@@ -1,8 +1,8 @@
 Step 1) Install LAMP Server
 
 > sudo apt-get update
-> sudo apt-get install lamp-server^
-> sudo apt-get install phpmyadmin
+
+> sudo apt-get install lamp-server^ phpmyadmin
 
 Step 2) Edit /etc/apache2/apache2.conf
 
