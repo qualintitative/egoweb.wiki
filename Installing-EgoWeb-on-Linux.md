@@ -47,5 +47,3 @@ In the folder “/protected/config", rename the file "main.php.example" to "main
 Step 10) Start Egoweb
 
 Open a browser and go to "http://localhost" to start using Egoweb.  You will be prompted to create an admin user.  After creating the user, you can log in to Egoweb with the user’s email and password.  Enjoy!
-
-NOTE: The initial installation was conducted with an administrator account. A non-admin account could not run wampserver. We attempted to set up wampserver to automatically load at startup without administrative rights but have not figured that out yet. We will update the documentation when we identify reliable procedures.
