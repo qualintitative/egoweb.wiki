@@ -1,10 +1,12 @@
+These are instructions for a machine running Ubuntu 14.10 with the latest Ubuntu / Debian repositories.  Open up a terminal on your server and execute the commands listed below.
+
 Step 1) Install LAMP Server
 
 > sudo apt-get update
 
 > sudo apt-get install lamp-server^ git
 
-You will be prompted for a password for mysql server.  You will need this password later.
+When prompted whether or not to install, hit 'y' and press enter.  Remember the root password you enter when installing the mysql server.  You will need this password later.
 
 Step 2) Configure Apache
 
@@ -20,8 +22,6 @@ Step 3) Enable the Apache rewrite and PHP Mcrypt modules
 > php5enmod mcrypt
 
 > service apache2 restart
-
-
 
 Step 4)  Configure MySQL Database
 
@@ -39,24 +39,19 @@ Step 4)  Configure MySQL Database
 
 > quit
 
-
-
 Step 5) Install the Egoweb PHP files into the Apache www directory.
 
 > git clone https://github.com/qualintitative/egoweb
 
 > rm -rf /var/www/*
 
-> cp -r egoweb/egowebWebApp/. /var/www/
+> cp -r egoweb/egowebWebApp/. /var/www/html/
 
+Step 6) Configure egoweb by running initialize.sh
 
+> cd /var/www/html
 
-Step 6) Configure egoweb
-
-In the folder “/var/www/protected/", create a new folder named "runtime".
-In the folder “/protected/config", rename the file "main.php.example" to "main.php".  If you changed the default database password in step 8, you will need to edit this file and change the corresponding values under the "db" section.
-
-
+> ./initialize.sh
 
 Step 7) Start Egoweb
 
