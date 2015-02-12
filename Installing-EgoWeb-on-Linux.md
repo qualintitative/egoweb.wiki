@@ -13,9 +13,11 @@ Step 2) Configure Apache
 Under <Directory /var/www/>, change AllowOverride None to AllowOverride All
 Ctrl + X and type Y to save.
 
-Step 3) Enable the Apache rewrite module
+Step 3) Enable the Apache rewrite and PHP Mcrypt modules
 
 > a2enmod rewrite
+
+> php5enmod mcrypt
 
 > service apache2 restart
 
