@@ -47,7 +47,7 @@ Step 5) Install the Egoweb PHP files into the Apache www directory.
 
 > cp -r egoweb/egowebWebApp/. /var/www/html/
 
-Step 6) Configure egoweb by running initialize.sh
+Step 6) Configure Yii by running initialize.sh
 
 > cd /var/www/html
 
