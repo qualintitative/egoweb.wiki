@@ -33,7 +33,7 @@ Step 4)  Configure MySQL Database
 
 > SOURCE ~/egoweb/sql/egoweb_db.sql
 
-**For production servers, please replace _egowebpass_ in the command below with a password of your choice.**
+**For production servers, please replace _egowebpass_ in the command below with a password of your choice.  If Egoweb is the only database you're setting up in MySQL, you may re-use the root password from Step 1.  Otherwise, please use a different password.**
 
 > CREATE USER 'egowebuser'@'localhost' IDENTIFIED BY '_egowebpass_';
 
