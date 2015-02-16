@@ -33,7 +33,7 @@ Step 4)  Configure MySQL Database
 
 > SOURCE ~/egoweb/sql/egoweb_db.sql
 
-**For production servers, please replace egowebuser and egowebpass in the command below with a username and password of your choice.**
+**For production servers, please replace egowebpass in the command below with a password of your choice.**
 
 > CREATE USER 'egowebuser'@'localhost' IDENTIFIED BY 'egowebpass';
 
@@ -55,7 +55,7 @@ Step 6) Configure Yii by running initialize.sh
 
 > ./initialize.sh
 
-**For production servers, you will need to edit /var/www/html/protected/config/main.php.  Replace egowebuser and egowebpass in the database connection string with the username and password you used in Step 4.**
+**For production servers, you will need to edit /var/www/html/protected/config/main.php.  Replace egowebuser and egowebpass in the database connection string with the password you used in Step 4.**
 
 Step 7) Start Egoweb
 
