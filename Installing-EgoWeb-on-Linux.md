@@ -59,4 +59,4 @@ Step 6) Configure Yii by running initialize.sh
 
 Step 7) Start Egoweb
 
-Open a browser and go to "http://localhost" (Or replace localhost with your IP) to start using Egoweb.  You will be prompted to create an admin user.  After creating the user, you can log in to Egoweb with the user’s email and password.  Enjoy!
+Open a browser and go to "http://localhost" (Or replace localhost with your IP) to start using Egoweb.  You will be prompted to create an admin user with a name, email (which will be used as a username for logging in), and password.  **Please note that this is different from the database username and password which allows Egoweb to connect to the MySQL database.  You may want to use a different password than the one used in Step 4.**    After creating the user, you can log in to Egoweb with the user’s email and password.  Enjoy!
