@@ -55,7 +55,7 @@ Step 6) Configure Yii by running initialize.sh
 
 > ./initialize.sh
 
-**For production servers, you will need to edit /var/www/html/protected/config/main.php.  Replace  _egowebpass_ in the database connection string with the password you used in Step 4.**
+**For production servers, you will need to edit /var/www/html/protected/config/main.php.  Replace  _egowebpass_ in the database connection string with the password you used in Step 4.  For additional security, you may change the encryption key near the bottom of the configuration file.**
 
 Step 7) Start Egoweb
 
