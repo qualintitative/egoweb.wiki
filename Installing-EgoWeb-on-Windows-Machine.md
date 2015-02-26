@@ -44,7 +44,7 @@ Click on the file input under "File to import".  Find "egoweb_db.sql" in the “
 
 Step 8) Add user privileges to egoweb database
 
-In the PHPMyAdmin browser window, click on "privileges" in the navigation menu, then click on the "Add User" link.  The default username is "egowebuser" and the default password is "egowebpass" (if you change these values, you will need to change the corresponding value in the "main.php" config file).  Select "Local" for the host field.  Click on "Go" at the bottom of the page.
+In the PHPMyAdmin browser window, click on "privileges" in the navigation menu, then click on the "Add User" link.  The default username is "egowebuser" and the default password is "egowebpass."  **For production servers, please replace _egowebpass_ with a password of your choice.  if you change this value you will need to change the corresponding value in the "main.php" config file**.  Select "Local" for the host field.  Click on "Go" at the bottom of the page.
 
 Step 9) Install the Egoweb PHP files into the WAMP www directory.
 
