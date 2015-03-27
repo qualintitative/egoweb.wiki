@@ -31,11 +31,11 @@ In the PHPMyAdmin browser window, click on "privileges" in the navigation menu, 
 
 This step is necessary to copy the hidden file .htaccess, which is necessary for Apache to set the configurations for EgoWeb.   Open up a terminal by going into the the Application Launcher and typing in "Terminal".  If you're running OS X Mavericks or Yosemite:
 
-*defaults write com.apple.finder AppleShowAllFiles -boolean true ; killall Finder
+> defaults write com.apple.finder AppleShowAllFiles -boolean true ; killall Finder
 
 if you're running OS X 10.8 or below, type the following command instead:
 
-*defaults write com.apple.finder AppleShowAllFiles TRUE ; killall Finder
+>defaults write com.apple.finder AppleShowAllFiles TRUE ; killall Finder
 
 
 7. Install the Egoweb PHP files into the MAMP htdocs directory.
