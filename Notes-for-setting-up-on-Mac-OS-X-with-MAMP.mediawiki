@@ -29,11 +29,18 @@ In the PHPMyAdmin browser window, click on "privileges" in the navigation menu, 
 
 6. Turn on Show Hidden Files for Finder
 
-This step is necessary
+This step is necessary to copy the hidden file .htaccess, which is necessary for Apache to set the configurations for EgoWeb.   Open up a terminal by going into the the Application Launcher and typing in "Terminal".  If you're running OS X Mavericks or Yosemite:
+
+*defaults write com.apple.finder AppleShowAllFiles -boolean true ; killall Finder
+
+if you're running OS X 10.8 or below, type the following command instead:
+
+*defaults write com.apple.finder AppleShowAllFiles TRUE ; killall Finder
+
 
 7. Install the Egoweb PHP files into the MAMP htdocs directory.
 
-Go to the folder "/Applications/MAMP/htdocs". You can open it from the WAMP menu by Click on Go -> Go to Folder.. in Finder.  Locate the folder "egowebWebApp" among the extracted files on the desktop and copy its contents into "/Applications/MAMP/htdocs".
+Go to the folder "/Applications/MAMP/htdocs". You can open it from the WAMP menu by Click on Go -> Go to Folder.. in Finder.  Locate the folder "egowebWebApp" among the extracted files on the desktop and copy its contents into "/Applications/MAMP/htdocs".  There should now be a file named "index.php" in the folder "/Applications/MAMP/htdocs".
 
 8. Configure egoweb
 
