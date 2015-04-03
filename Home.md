@@ -1,11 +1,10 @@
 Welcome to the egoweb wiki!
 
+There are installations instruction wiki pages.  Also we are adding info about using EgoWeb to egoweb.info. More to come. Some of the info there is out of date but we ware working on improving them. 
+
 Here are some informational links:
 
-https://www.rand.org/content/rand/methods/egoweb.html
+egoweb.info
 
-http://blusky.io/ego-web-2-0/
-
-Go to Pages to see details about EgoWeb 2.0
-
+www.rand.org/methods/egoweb
 
