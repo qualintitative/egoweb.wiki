@@ -4,7 +4,7 @@ There are installations instruction wiki pages.  Also we are adding info about u
 
 Here are some informational links:
 
-egoweb.info
+http://egoweb.info
 
 www.rand.org/methods/egoweb
 
