@@ -12,7 +12,7 @@ Step 2) Configure Apache
 
 > sudo nano /etc/apache2/apache2.conf
 
-Under <Directory /var/www/>, change AllowOverride None to AllowOverride All
+Under &lt;Directory /var/www/&gt;, change AllowOverride None to AllowOverride All
 Ctrl + X and type Y to save.
 
 Step 3) Enable the Apache rewrite and PHP Mcrypt modules
