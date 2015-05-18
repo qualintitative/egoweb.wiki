@@ -2,10 +2,10 @@ This set of instructions assumes you followed the Linux setup instructions on th
 
 After logging in, type these following commands:
 
-cd egoweb
-git pull
-cd ..
-rm -rf /var/www/*
-cp -r egoweb/egowebWebApp/. /var/www/html/
- cd /var/www/html
-./initialize.sh
+    cd egoweb
+    git pull
+    cd ..
+    rm -rf /var/www/*
+    cp -r egoweb/egowebWebApp/. /var/www/html/
+    cd /var/www/html
+    ./initialize.sh
