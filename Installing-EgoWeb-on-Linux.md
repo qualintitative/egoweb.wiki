@@ -23,7 +23,16 @@ Step 3) Enable the Apache rewrite and PHP Mcrypt modules
 
 > service apache2 restart
 
-Step 4)  Configure MySQL Database
+Step 4) Install the Egoweb PHP files into the Apache www directory.
+
+> git clone https://github.com/qualintitative/egoweb
+
+> rm -rf /var/www/*
+
+> cp -r egoweb/egowebWebApp/. /var/www/html/
+
+
+Step 5)  Configure MySQL Database
 
 > mysql -p
 
@@ -40,14 +49,6 @@ Step 4)  Configure MySQL Database
 > GRANT ALL PRIVILEGES ON egoweb.* TO 'egowebuser'@'localhost';
 
 > quit
-
-Step 5) Install the Egoweb PHP files into the Apache www directory.
-
-> git clone https://github.com/qualintitative/egoweb
-
-> rm -rf /var/www/*
-
-> cp -r egoweb/egowebWebApp/. /var/www/html/
 
 Step 6) Configure Yii by running initialize.sh
 
