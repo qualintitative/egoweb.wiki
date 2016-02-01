@@ -6,6 +6,6 @@ After logging in, type these following commands:
     git pull
     cd ..
     rm -rf /var/www/*
-    cp -r egoweb/egowebWebApp/. /var/www/html/
+    cp -r egoweb/app/. /var/www/html/
     cd /var/www/html
     ./initialize.sh
