@@ -29,7 +29,7 @@ Step 4) Install the Egoweb PHP files into the Apache www directory.
 
 > rm -rf /var/www/*
 
-> cp -r egoweb/egowebWebApp/. /var/www/html/
+> cp -r egoweb/app/. /var/www/html/
 
 
 Step 5)  Configure MySQL Database
