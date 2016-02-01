@@ -39,7 +39,7 @@ if you're running OS X 10.8 or below, type the following command instead:
 
 7) Install the Egoweb PHP files into the MAMP htdocs directory.
 
-Go to the folder "/Applications/MAMP/htdocs". You can open it from the WAMP menu by Click on Go -> Go to Folder.. in Finder.  Locate the folder "egowebWebApp" among the extracted files on the desktop and copy its contents into "/Applications/MAMP/htdocs".  There should now be a file named "index.php" in the folder "/Applications/MAMP/htdocs".
+Go to the folder "/Applications/MAMP/htdocs". You can open it from the WAMP menu by Click on Go -> Go to Folder.. in Finder.  Locate the folder "app" among the extracted files on the desktop and copy its contents into "/Applications/MAMP/htdocs".  There should now be a file named "index.php" in the folder "/Applications/MAMP/htdocs".
 
 8) Configure egoweb
 
