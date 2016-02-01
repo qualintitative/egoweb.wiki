@@ -49,7 +49,7 @@ In the PHPMyAdmin browser window, click on "privileges" in the navigation menu, 
 Step 9) Install the Egoweb PHP files into the WAMP www directory.
 
 Open the folder "C:\wamp\www" and delete the existing files.  You can open it from the WAMP menu by selecting "www directory" 
-Locate the folder "egowebWebApp" among the extracted files on the desktop and copy its contents into "C:\wamp\www".  There should now be a new "index.php" file in the folder "C:\wamp\www".  
+Locate the folder "app" among the extracted files on the desktop and copy its contents into "C:\wamp\www".  There should now be a new "index.php" file in the folder "C:\wamp\www".  
 
 Step 10) Configure egoweb
 
