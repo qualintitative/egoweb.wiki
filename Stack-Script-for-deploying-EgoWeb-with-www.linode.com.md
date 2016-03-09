@@ -1,4 +1,4 @@
-The script below is available in the www.linode.com stack script library.  This StackScript installs EgoWeb and all software required to run EgoWeb on linode.  Most of the code should work on other systems.  
+The script below is available in the www.linode.com stack script library.  This StackScript installs EgoWeb and all software required to run EgoWeb on linode.  Most of the code should work on other systems. The Current Distribution is set to Ubuntu 14.04 LTS. 
 
 
 `#!/bin/bash`
