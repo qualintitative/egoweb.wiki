@@ -2,7 +2,9 @@ The script below is available in the www.linode.com stack script library.  This 
 
 
 `#!/bin/bash`
+
 `set -e`
+
 `# <UDF name="db_password" Label="MySQL root Password" />`
 
 `DB_NAME="egoweb"`
