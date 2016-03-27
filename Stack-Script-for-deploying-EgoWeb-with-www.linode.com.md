@@ -57,7 +57,7 @@ The script below is available in the www.linode.com stack script library.  This 
 
 `echo 'ADDING EGOWEB FILES TO WEB DIRECTORY'`
 
-`sudo cp -r egoweb/egowebWebApp/. /var/www/html/`
+`sudo cp -r egoweb/app/. /var/www/html/`
 
 `echo 'SETTING UP TABLES IN MYSQL FOR EGOWEB - USE SQL FILE AS SOURCE'`
 
