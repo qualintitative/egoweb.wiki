@@ -2,7 +2,7 @@ Egoweb has various safety features to ensure secure data storage & transmission 
 1. Potentially sensitive survey response data is encrypted in the database.  
 2. Brute force login attempts are prevented by forcing a captcha image verification input after a certain number of bad logins.    
 3. Malicious cross site scripting attacks are prevented by passing a randomly generated token with each request.  
-4. Upload file sizes are limited to prevent possible crashing the site and malicious access.   
+4. Upload file sizes are limited to prevent crashing the site and gaining malicious access.   
 
 Most security feature are configured in **protected/config/main.php**:
 1. The data encryption key and algorithm are configured in the "securityManager" and "params" sections.   
