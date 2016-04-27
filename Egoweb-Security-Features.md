@@ -8,7 +8,7 @@ Egoweb security features include:
 5. Access to (potentially sensitive) survey response data in the web UI requires appropriate role-level access.  
 6. API level access requires API key.    
 
-Most security feature are configured in **protected/config/main.php**:  
+Most security feature are configured in **[app/protected/config/main.php](https://github.com/qualintitative/egoweb/blob/master/app/protected/config/main.php.example)**:  
 1. The data encryption key and algorithm are configured in the "securityManager" and "params" sections.   
 2. "maxLoginAttempts" is configured in the "securityManager" section.  
 3. "enableCsrfValidation" and "noCsrfValidationRoutes" are configured in the "request" section.  
