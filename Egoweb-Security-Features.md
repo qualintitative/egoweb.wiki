@@ -10,6 +10,7 @@ Most security feature are configured in **protected/config/main.php**:
 1. The data encryption key and algorithm are configured in the "securityManager" and "params" sections.   
 2. "maxLoginAttempts" is configured in the "securityManager" section.  
 3. "enableCsrfValidation" and "noCsrfValidationRoutes" are configured in the "request" section.  
-4. "maxUploadFileSize" is configured in the "params" section.  
+4. "maxUploadFileSize" is configured in the "params" section. 
+5. "apiKey" is configured in the "params" section.
 
 Furthermore, SQL injection is prevented via the data layer through ORM and prepared statements.
