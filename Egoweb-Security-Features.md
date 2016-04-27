@@ -1,4 +1,4 @@
-Egoweb has various safety features to ensure secure data storage & transmission as well as prevent unauthorized access. Egoweb security features include:  
+Egoweb has various safety features to ensure secure data storage & transmission and prevent unauthorized access. Egoweb security features include:  
 1. Potentially sensitive survey response data is encrypted in the database.  
 2. Brute force login attempts are prevented by forcing a captcha image verification input after a certain number of bad logins.    
 3. Malicious cross site scripting attacks are prevented by passing a randomly generated token with each request.  
