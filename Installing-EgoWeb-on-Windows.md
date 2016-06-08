@@ -28,7 +28,7 @@ From the WAMP menu, make sure Apache -> Apache Modules -> rewrite_module is chec
 
 Step 5) Launch PHPMyAdmin
 
-Click on the WAMP menu in the system tray, and visit PHPMyAdmin, a PHP Application that allows you to manage the MySQL server in WAMP.    A browser should open with PHPMyAdmin loaded.  If you are prompted for a password, leave it blank and log in.
+Click on the WAMP menu in the system tray, and visit PHPMyAdmin, a PHP Application that allows you to manage the MySQL server in WAMP.    A browser should open with PHPMyAdmin loaded.  The default username for PhpMyAdmin is "root".  If you are prompted for a password, leave it blank and log in.
 
 
 Step 6) Create default egoweb database.
