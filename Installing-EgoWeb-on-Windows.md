@@ -9,6 +9,9 @@ Step 1) Install WAMP Server
 Install wampserver by first going to http://www.wampserver.com/en/ and downloading the appropriate version.
 This example was made using WAMP version 2.5, 64-bit.
 
+**NOTE: We have at least oen example of a user who had installatin problems with WAMP 3.0 and the problem was fixed by using 2.5. Therefore we recommend 2.5!**
+
+
 Select default options for the install.
 
 Step 2) Start WAMP Server and services
