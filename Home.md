@@ -2,10 +2,4 @@ Welcome to the EgoWeb 2.0 wiki on github!  (NOTE: All installation instgructions
 
 The wiki pages here are designed to provide the users of EgoWeb with documentation for installation, troubleshooting, and tips on using. The documentation here is always being updated. Be in touch if you are looking for help and do not see a document that resolves your issue.
 
-Here are some informational links:
-
-egoweb.wikispaces.com (new wiki for installation, etc.)
-
-http://egoweb.info (Currently has information for how to use egoweb, will eventually be a landing page.)
-
-www.rand.org/methods/egoweb (Information for how RAND has been using EgoWeb.)
+For more information about EgoWeb, go to: egoweb.wikispaces.com. This is a new wiki that has all of the documentation that was previously available in this wiki and egoweb.info.
