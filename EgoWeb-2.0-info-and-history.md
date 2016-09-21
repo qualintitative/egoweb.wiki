@@ -1,8 +1,0 @@
-Social network analysis is a key methodology in modern sociological research and is used extensively in wide range of applications and other disciplines as well. Some common network analysis applications include data aggregation and mining, network propagation modeling, network modeling and sampling, user attribute and behavior analysis, community-maintained resource support, and more. Visual representation of social networks is important to understand the network data and convey the result of the analysis.
-
-EgoWeb 2.0 is the result of an ongoing collaborative effort by non-profit research centers and universities to conduct social network analyses and present the data visually. The first version of EgoWeb was a modification to the open source personal/egocentric network data collection java-based software EgoNet, which was uploaded to the file sharing system SourceForge by Chris McCarty at the University of Florida in 2009.
-
-Researchers at RAND Corporation started developing and expanding upon EgoWeb in 2010 to improve flexibility in administering egocentric/personal network data collection surveys and to expand the range of types of studies that could be conducted. Versions of the java-based EgoWeb are available on GitHub.
-
-In 2013, RAND and researchers at UCLA collaboratively developed EgoWeb 2.0 with software development by blu SKY (bluscs.com). It is now a PHP-based webserver application and can be used in interviewer-assisted interviews using iPads and in respondent-driven surveys over the web with email recruitment invitations. EgoWeb 2.0 has also been expanded to enable collection of data for cognitive and whole networks in addition to egocentric/personal networks.
-
