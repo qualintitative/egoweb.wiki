@@ -1,3 +1,1 @@
-If attempts to login with any administrative passwords fail, access can be regained to an EgoWeb installation by deleting all entries in the "user" table. If this table is blank when a user attempts to open an EgoWeb instance, the user is immediately prompted to create an administrative account name and password. Deleting entries in the "user" table can be done using mysql for Linux installations, WAMP for Windows installations, and MAMP for Mac installations.  
-
-After re-entry into EgoWeb, any users that were deleted would have to be re-created using the new administrator account.  
+Go to the following page at the new [EgoWeb Wikispaces Site](http://egoweb.wikispaces.com/EgoWeb+2.0+Home) to read the [EgoWeb Wikispaces Miscellaneous Information Topic - How to Reset an Admin Password](http://egoweb.wikispaces.com/Install+EgoWeb#Miscellaneous Information-Reset admin password)
