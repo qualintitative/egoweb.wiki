@@ -1,1 +1,1 @@
-Repeat steps from the main installation instructions starting with 9 (copy files from the .zip file webapp folder into the www folder).  
+Installation instructions have been moved the new [EgoWeb Wikispaces Site](http://egoweb.wikispaces.com), at the following page: [egoweb.wikispaces.com Updating Windows installation instructions.](http://egoweb.wikispaces.com/Install+EgoWeb#Desktop and Laptop installs-Windows machine-Updating Windows machines)  
