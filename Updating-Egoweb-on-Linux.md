@@ -1,4 +1,4 @@
-Installation instructions have been moved the new [EgoWeb Wikispaces Site](http://egoweb.wikispaces.com), at the following page: [egoweb.wikispaces.com Updating Linux installation instructions.](http://egoweb.wikispaces.com/Install+EgoWeb#Installing Linux--Updating a Linux Server)  
+Installation instructions have been moved the new [EgoWeb 2.0 Wiki](http://www.qualintitative.com/wiki/doku.php/egoweb_2.0_home), at the following page: [EgoWeb 2.0 Linux installation instructions](http://www.qualintitative.com/wiki/doku.php/install).
 
 
 
