@@ -1,1 +1,1 @@
-Go to the following page at the new [EgoWeb Wikispaces Site](http://egoweb.wikispaces.com/EgoWeb+2.0+Home) to read the [EgoWeb Wikispaces Miscellaneous Information Topic - How to Reset an Admin Password](http://egoweb.wikispaces.com/Install+EgoWeb#Miscellaneous Information-Reset admin password)
+Go to "egoweb.info" which directs to the new [EgoWeb Wiki](http://www.qualintitative.com/wiki/doku.php/security) to read the [EgoWeb Wiki Troubleshooting Page - How to Reset an Admin Password](http://www.qualintitative.com/wiki/doku.php/troubleshoot#reset_admin_password)
