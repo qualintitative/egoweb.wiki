@@ -1,1 +1,1 @@
-Go to "egoweb.info" at the new [EgoWeb Wiki](http://www.qualintitative.com/wiki) and look for the link on the left hand side for [security features](http://www.qualintitative.com/wiki/doku.php/security). 
+Go to "egoweb.info" at the new [EgoWeb Wiki](http://www.qualintitative.com/wiki/doku.php/egoweb_2.0_home) and look for the link on the left hand side for [security features](http://www.qualintitative.com/wiki/doku.php/security). 
