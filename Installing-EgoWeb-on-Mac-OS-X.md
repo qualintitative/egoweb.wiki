@@ -1,3 +1,3 @@
-Installation instructions have been moved the new [EgoWeb Wikispaces Site](http://egoweb.wikispaces.com), at the following page: [egoweb.wikispaces.com Mac OS installation instructions.](http://egoweb.wikispaces.com/Install+EgoWeb#Desktop and Laptop installs-Mac OS)  
+Installation instructions have been moved the new [EgoWeb Wiki](http://www.qualintitative.com/wiki/doku.php/egoweb_2.0_home), at the following page: [EgoWeb installation instructions.](http://www.qualintitative.com/wiki/doku.php/install)  
 
 
