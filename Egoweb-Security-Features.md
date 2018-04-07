@@ -1,1 +1,1 @@
-Go to the following page at the new [EgoWeb Wikispaces Site](http://egoweb.wikispaces.com/EgoWeb+2.0+Home) to read the [EgoWeb Wikispaces Page Security Features](http://egoweb.wikispaces.com/EgoWeb+Security+Features)
+Go to "egoweb.info" at the new EgoWeb Wiki and look for the link on the left hand side for security features. 
